@@ -186,6 +186,148 @@ footer { text-align:center; color:var(--text-muted); font-size:11px; padding:18p
   .schedule-table th:nth-child(3), .schedule-table td:nth-child(3) { width:27%; }
   .schedule-table th:nth-child(4), .schedule-table td:nth-child(4) { width:32%; }
 }
+
+/* HEBRON PRACTICE ROOM */
+.hebron-section {
+  margin: 26px 0 30px;
+  padding: 18px;
+  border: 1px solid #C9DCD6;
+  border-radius: 18px;
+  background: #EDF5F0;
+  color: #203B36;
+}
+.hebron-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+.hebron-kicker {
+  color: #64877D;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: .19em;
+}
+.hebron-heading h2 {
+  margin: 4px 0 0;
+  color: #244C43;
+  font-size: 21px;
+}
+.hebron-heading p {
+  margin: 5px 0 0;
+  color: #6A817A;
+  font-size: 12px;
+}
+.hebron-mark {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  color: white;
+  background: #47796D;
+  font-size: 21px;
+}
+.hebron-list {
+  display: grid;
+  gap: 9px;
+}
+.hebron-song {
+  display: grid;
+  grid-template-columns: 72px minmax(0,1fr);
+  gap: 11px;
+  padding: 11px;
+  border: 1px solid #D6E4DE;
+  border-radius: 13px;
+  background: white;
+}
+.hebron-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 66px;
+  border-radius: 10px;
+  color: white;
+  background: #47796D;
+  font-size: 11px;
+  font-weight: 750;
+}
+.hebron-date strong {
+  font-size: 18px;
+}
+.hebron-song-main { min-width: 0; }
+.hebron-song h3 {
+  margin: 1px 0 0;
+  color: #263F39;
+  font-size: 16px;
+}
+.hebron-song-meta {
+  margin-top: 3px;
+  color: #82958E;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .08em;
+}
+.hebron-parts {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 5px;
+  margin-top: 8px;
+}
+.hebron-part {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 36px;
+  border: 1px solid #D6E4DE;
+  border-radius: 8px;
+  background: #F2F7F4;
+  color: #315D51;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 850;
+}
+.hebron-part small {
+  color: #82958E;
+  font-size: 10px;
+}
+.hebron-whole {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 35px;
+  margin-top: 5px;
+  padding: 6px 10px;
+  border: 1px solid #A9C7BB;
+  border-radius: 8px;
+  background: #E8F2ED;
+  color: #315D51;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 850;
+}
+@media (max-width:600px) {
+  .hebron-section {
+    margin: 18px 0 22px;
+    padding: 12px;
+    border-radius: 13px;
+  }
+  .hebron-heading h2 { font-size: 19px; }
+  .hebron-song {
+    grid-template-columns: 60px minmax(0,1fr);
+    gap: 8px;
+    padding: 8px;
+  }
+  .hebron-date { min-height: 60px; }
+  .hebron-date strong { font-size: 16px; }
+  .hebron-song h3 { font-size: 14px; }
+  .hebron-part { min-height: 35px; font-size: 12px; }
+  .hebron-part small { font-size: 9px; }
+}
+  
 </style>
 </head>
 <body>
@@ -221,6 +363,70 @@ footer { text-align:center; color:var(--text-muted); font-size:11px; padding:18p
     </section>
     <section class="song-list" id="songList" aria-live="polite"></section>
     <div class="empty" id="empty">검색 결과가 없습니다. 다른 곡명이나 파트를 선택해 주세요.</div>
+    
+<section class="hebron-section" aria-labelledby="hebronTitle">
+
+  <div class="hebron-heading">
+    <div>
+      <div class="hebron-kicker">HEBRON PRACTICE ROOM</div>
+      <h2 id="hebronTitle">헤브론 연습실</h2>
+      <p>헤브론 찬양대의 파트별 연습자료</p>
+    </div>
+    <div class="hebron-mark">♪</div>
+  </div>
+
+  <div class="hebron-list">
+
+    <!-- 11월 22일 -->
+    <article class="hebron-song">
+      <div class="hebron-date">
+        <strong>11.22</strong>
+        11월 22일
+      </div>
+
+      <div class="hebron-song-main">
+        <h3>이 마음을 품으라</h3>
+        <div class="hebron-song-meta">HEBRON · CHOIR PRACTICE</div>
+
+        <div class="hebron-parts">
+          <a class="hebron-part" href="https://www.vitnara.co.kr/file_server/23/17/17%20s.mp4" target="_blank" rel="noopener noreferrer">S <small>소프라노</small></a>
+          <a class="hebron-part" href="https://www.vitnara.co.kr/file_server/23/17/17%20a.mp4" target="_blank" rel="noopener noreferrer">A <small>알토</small></a>
+          <a class="hebron-part" href="https://www.vitnara.co.kr/file_server/23/17/17%20t.mp4" target="_blank" rel="noopener noreferrer">T <small>테너</small></a>
+          <a class="hebron-part" href="https://www.vitnara.co.kr/file_server/23/17/17%20b.mp4" target="_blank" rel="noopener noreferrer">B <small>베이스</small></a>
+        </div>
+
+        <a class="hebron-whole" href="https://youtu.be/GKS8XlB5T1A?si=8YdtiSqSWBss-3VQ" target="_blank" rel="noopener noreferrer">
+          ♪ 전체 합창 듣기
+        </a>
+      </div>
+    </article>
+
+    <!-- 12월 29일 -->
+    <article class="hebron-song">
+      <div class="hebron-date">
+        <strong>12.29</strong>
+        12월 29일
+      </div>
+
+      <div class="hebron-song-main">
+        <h3>천사들의 합창</h3>
+        <div class="hebron-song-meta">HEBRON · CHOIR PRACTICE</div>
+
+        <div class="hebron-parts">
+          <a class="hebron-part" href="https://youtu.be/mfQZjKPNN6o?si=ew8W5UavclCevYPt" target="_blank" rel="noopener noreferrer">S <small>소프라노</small></a>
+          <a class="hebron-part" href="https://youtu.be/cVxZzTY5qpI?si=7LrhZwTvraFFuKyu" target="_blank" rel="noopener noreferrer">A <small>알토</small></a>
+          <a class="hebron-part" href="https://youtu.be/71cuDVqQiV0?si=w84MKXNeHLkJuLt8" target="_blank" rel="noopener noreferrer">T <small>테너</small></a>
+          <a class="hebron-part" href="https://youtu.be/ebCugRW8ugA?si=Uh_iy8DONgp-bV5H" target="_blank" rel="noopener noreferrer">B <small>베이스</small></a>
+        </div>
+
+        <a class="hebron-whole" href="https://youtu.be/qFkrE-fok8o?si=OoNlFoReV91Jrb8L" target="_blank" rel="noopener noreferrer">
+          ♪ 전체 합창 듣기
+        </a>
+      </div>
+    </article>
+
+  </div>
+</section>
     <aside class="notice">
       <strong>연습 안내</strong><br>
       파트 버튼은 해당 파트의 연습자료를, ‘전체 합창 듣기’는 전체 합창 영상을 새 창으로 엽니다.
